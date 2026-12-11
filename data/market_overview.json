@@ -2,243 +2,234 @@
   "movers": {
     "movers": [
       {
-        "n": 567,
-        "label": "trout",
+        "n": 73,
+        "label": "seager",
         "category": "baseball",
-        "prev_avg": 903.01,
+        "prev_avg": 477.41,
         "direction": "up",
-        "pct_change": 7.31,
-        "current_avg": 969
+        "pct_change": 7.32,
+        "current_avg": 512.36
       },
       {
-        "n": 766,
-        "label": "ruth",
-        "category": "vintage",
-        "prev_avg": 8680.13,
-        "direction": "down",
-        "pct_change": -2.49,
-        "current_avg": 8464.08
-      },
-      {
-        "n": 1388,
-        "label": "mahomes",
-        "category": "football",
-        "prev_avg": 3400.3,
-        "direction": "down",
-        "pct_change": -2.37,
-        "current_avg": 3319.69
-      },
-      {
-        "n": 1620,
-        "label": "ohtani",
+        "n": 298,
+        "label": "pujols",
         "category": "baseball",
-        "prev_avg": 12504.15,
+        "prev_avg": 596.09,
         "direction": "down",
-        "pct_change": -1.76,
-        "current_avg": 12284.47
+        "pct_change": -2.41,
+        "current_avg": 581.75
       },
       {
-        "n": 99,
-        "label": "tyreek",
-        "category": "football",
-        "prev_avg": 364.46,
-        "direction": "down",
-        "pct_change": -1.76,
-        "current_avg": 358.04
-      },
-      {
-        "n": 600,
-        "label": "griffey",
+        "n": 133,
+        "label": "altuve",
         "category": "baseball",
-        "prev_avg": 663.76,
+        "prev_avg": 624.72,
         "direction": "down",
-        "pct_change": -1.75,
-        "current_avg": 652.13
+        "pct_change": -2.12,
+        "current_avg": 611.45
       },
       {
-        "n": 423,
+        "n": 92,
+        "label": "sosa",
+        "category": "baseball",
+        "prev_avg": 551.51,
+        "direction": "down",
+        "pct_change": -1.72,
+        "current_avg": 542
+      },
+      {
+        "n": 200,
+        "label": "kershaw",
+        "category": "baseball",
+        "prev_avg": 540.9,
+        "direction": "down",
+        "pct_change": -1.67,
+        "current_avg": 531.87
+      },
+      {
+        "n": 162,
+        "label": "rivera",
+        "category": "baseball",
+        "prev_avg": 667.8,
+        "direction": "down",
+        "pct_change": -1.3,
+        "current_avg": 659.13
+      },
+      {
+        "n": 177,
+        "label": "ortiz",
+        "category": "baseball",
+        "prev_avg": 536.4,
+        "direction": "down",
+        "pct_change": -1.14,
+        "current_avg": 530.26
+      },
+      {
+        "n": 434,
         "label": "jeter",
         "category": "baseball",
-        "prev_avg": 1165.72,
+        "prev_avg": 1147.03,
         "direction": "down",
-        "pct_change": -1.6,
-        "current_avg": 1147.03
+        "pct_change": -1.07,
+        "current_avg": 1134.77
       },
       {
-        "n": 655,
-        "label": "allen",
-        "category": "football",
-        "prev_avg": 450.31,
-        "direction": "up",
-        "pct_change": 1.59,
-        "current_avg": 457.49
-      },
-      {
-        "n": 127,
-        "label": "stroud",
-        "category": "football",
-        "prev_avg": 378.33,
-        "direction": "down",
-        "pct_change": -1.26,
-        "current_avg": 373.58
-      },
-      {
-        "n": 79,
-        "label": "mharrison",
-        "category": "football",
-        "prev_avg": 383.74,
-        "direction": "down",
-        "pct_change": -1.22,
-        "current_avg": 379.06
-      },
-      {
-        "n": 578,
-        "label": "judge",
+        "n": 110,
+        "label": "alonso",
         "category": "baseball",
-        "prev_avg": 444.92,
+        "prev_avg": 343.13,
         "direction": "down",
-        "pct_change": -0.96,
-        "current_avg": 440.67
+        "pct_change": -1.05,
+        "current_avg": 339.52
       },
       {
-        "n": 391,
-        "label": "peyton",
-        "category": "football",
-        "prev_avg": 498.31,
-        "direction": "down",
-        "pct_change": -0.95,
-        "current_avg": 493.58
-      },
-      {
-        "n": 682,
-        "label": "pokemon-bgs10",
-        "category": "pokemon",
-        "prev_avg": 2776.97,
-        "direction": "up",
-        "pct_change": 0.79,
-        "current_avg": 2798.94
-      },
-      {
-        "n": 400,
-        "label": "ant",
-        "category": "basketball",
-        "prev_avg": 500.05,
-        "direction": "down",
-        "pct_change": -0.76,
-        "current_avg": 496.24
-      },
-      {
-        "n": 234,
-        "label": "soto",
-        "category": "baseball",
-        "prev_avg": 458.76,
-        "direction": "down",
-        "pct_change": -0.76,
-        "current_avg": 455.29
-      },
-      {
-        "n": 987,
-        "label": "wemby",
-        "category": "basketball",
-        "prev_avg": 2815.67,
-        "direction": "up",
-        "pct_change": 0.74,
-        "current_avg": 2836.57
-      },
-      {
-        "n": 219,
-        "label": "daniels",
-        "category": "football",
-        "prev_avg": 393.04,
-        "direction": "down",
-        "pct_change": -0.65,
-        "current_avg": 390.5
-      },
-      {
-        "n": 327,
+        "n": 322,
         "label": "pikachu",
         "category": "pokemon",
-        "prev_avg": 1640.98,
+        "prev_avg": 1650.86,
         "direction": "up",
-        "pct_change": 0.6,
-        "current_avg": 1650.86
+        "pct_change": 0.93,
+        "current_avg": 1666.24
       },
       {
-        "n": 190,
-        "label": "purdy",
-        "category": "football",
-        "prev_avg": 475.79,
+        "n": 587,
+        "label": "griffey",
+        "category": "baseball",
+        "prev_avg": 652.13,
         "direction": "up",
-        "pct_change": 0.57,
-        "current_avg": 478.52
+        "pct_change": 0.91,
+        "current_avg": 658.09
       },
       {
-        "n": 885,
-        "label": "lebron",
-        "category": "basketball",
-        "prev_avg": 8927.39,
+        "n": 247,
+        "label": "freeman",
+        "category": "baseball",
+        "prev_avg": 488.77,
+        "direction": "down",
+        "pct_change": -0.76,
+        "current_avg": 485.07
+      },
+      {
+        "n": 194,
+        "label": "fthomas",
+        "category": "baseball",
+        "prev_avg": 525.78,
+        "direction": "down",
+        "pct_change": -0.75,
+        "current_avg": 521.86
+      },
+      {
+        "n": 450,
+        "label": "bonds",
+        "category": "baseball",
+        "prev_avg": 603.18,
+        "direction": "down",
+        "pct_change": -0.68,
+        "current_avg": 599.05
+      },
+      {
+        "n": 255,
+        "label": "ripken",
+        "category": "baseball",
+        "prev_avg": 546.23,
         "direction": "up",
-        "pct_change": 0.54,
-        "current_avg": 8975.96
+        "pct_change": 0.64,
+        "current_avg": 549.73
+      },
+      {
+        "n": 204,
+        "label": "acuna",
+        "category": "baseball",
+        "prev_avg": 557.98,
+        "direction": "down",
+        "pct_change": -0.63,
+        "current_avg": 554.44
+      },
+      {
+        "n": 223,
+        "label": "mcgwire",
+        "category": "baseball",
+        "prev_avg": 452.34,
+        "direction": "down",
+        "pct_change": -0.57,
+        "current_avg": 449.75
+      },
+      {
+        "n": 302,
+        "label": "mookie",
+        "category": "baseball",
+        "prev_avg": 524.45,
+        "direction": "down",
+        "pct_change": -0.53,
+        "current_avg": 521.65
+      },
+      {
+        "n": 1348,
+        "label": "pokemon-psa10",
+        "category": "pokemon",
+        "prev_avg": 4984.16,
+        "direction": "down",
+        "pct_change": 0.52,
+        "current_avg": 5009.97
       },
       {
         "n": 187,
-        "label": "marino",
+        "label": "purdy",
         "category": "football",
-        "prev_avg": 623.18,
-        "direction": "up",
-        "pct_change": -0.53,
-        "current_avg": 619.89
+        "prev_avg": 478.52,
+        "direction": "down",
+        "pct_change": -0.46,
+        "current_avg": 476.32
       },
       {
-        "n": 1359,
-        "label": "pokemon-psa10",
-        "category": "pokemon",
-        "prev_avg": 4958.4,
-        "direction": "up",
-        "pct_change": 0.52,
-        "current_avg": 4984.16
+        "n": 3413,
+        "label": "baseball-auto",
+        "category": "baseball",
+        "prev_avg": 1435.46,
+        "direction": "down",
+        "pct_change": -0.43,
+        "current_avg": 1429.28
       },
       {
-        "n": 1551,
+        "n": 126,
+        "label": "stroud",
+        "category": "football",
+        "prev_avg": 373.58,
+        "direction": "up",
+        "pct_change": 0.33,
+        "current_avg": 374.82
+      },
+      {
+        "n": 983,
+        "label": "wemby",
+        "category": "basketball",
+        "prev_avg": 2836.57,
+        "direction": "up",
+        "pct_change": 0.33,
+        "current_avg": 2846.04
+      },
+      {
+        "n": 882,
+        "label": "lebron",
+        "category": "basketball",
+        "prev_avg": 8975.96,
+        "direction": "up",
+        "pct_change": 0.32,
+        "current_avg": 9005.05
+      },
+      {
+        "n": 1546,
         "label": "jordan",
         "category": "basketball",
-        "prev_avg": 8932.63,
+        "prev_avg": 8976.03,
         "direction": "up",
-        "pct_change": 0.49,
-        "current_avg": 8976.03
-      },
-      {
-        "n": 3849,
-        "label": "football-auto",
-        "category": "football",
-        "prev_avg": 2939.31,
-        "direction": "up",
-        "pct_change": -0.46,
-        "current_avg": 2925.79
-      },
-      {
-        "n": 234,
-        "label": "burrow",
-        "category": "football",
-        "prev_avg": 388.15,
-        "direction": "up",
-        "pct_change": -0.46,
-        "current_avg": 386.37
+        "pct_change": 0.25,
+        "current_avg": 8998.08
       }
     ]
   },
   "index_basketball": {
     "series": [
-      {
-        "avg": 1992.34,
-        "date": "2026-09-11",
-        "median": 482.71,
-        "category": "basketball",
-        "listings": 6697,
-        "floor_min": 200,
-        "total_value": 16646802.37
-      },
       {
         "avg": 1992.32,
         "date": "2026-09-12",
@@ -1039,33 +1030,33 @@
         "listings": 11893,
         "floor_min": 200,
         "total_value": 35699556.58
+      },
+      {
+        "avg": 2351.74,
+        "date": "2026-12-11",
+        "median": 494.62,
+        "category": "basketball",
+        "listings": 11863,
+        "floor_min": 200,
+        "total_value": 35670702.08
       }
     ]
   },
   "floor_basketball": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "categories": [
       {
-        "avg": 2346.54,
-        "median": 494.5,
+        "avg": 2351.74,
+        "median": 494.62,
         "category": "basketball",
-        "listings": 11893,
+        "listings": 11863,
         "floor_min": 200,
-        "total_value": 35699556.58
+        "total_value": 35670702.08
       }
     ]
   },
   "index_football": {
     "series": [
-      {
-        "avg": 1117.45,
-        "date": "2026-09-11",
-        "median": 406.59,
-        "category": "football",
-        "listings": 5968,
-        "floor_min": 200,
-        "total_value": 10780678.44
-      },
       {
         "avg": 1117.71,
         "date": "2026-09-12",
@@ -1866,33 +1857,33 @@
         "listings": 10527,
         "floor_min": 200,
         "total_value": 35702331.03
+      },
+      {
+        "avg": 1759.27,
+        "date": "2026-12-11",
+        "median": 369.12,
+        "category": "football",
+        "listings": 10509,
+        "floor_min": 200,
+        "total_value": 35691064.53
       }
     ]
   },
   "floor_football": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "categories": [
       {
-        "avg": 1758.83,
-        "median": 369.17,
+        "avg": 1759.27,
+        "median": 369.12,
         "category": "football",
-        "listings": 10527,
+        "listings": 10509,
         "floor_min": 200,
-        "total_value": 35702331.03
+        "total_value": 35691064.53
       }
     ]
   },
   "index_baseball": {
     "series": [
-      {
-        "avg": 834.86,
-        "date": "2026-09-11",
-        "median": 353.62,
-        "category": "baseball",
-        "listings": 7220,
-        "floor_min": 200,
-        "total_value": 13040859.74
-      },
       {
         "avg": 835.09,
         "date": "2026-09-12",
@@ -2693,33 +2684,33 @@
         "listings": 12436,
         "floor_min": 200,
         "total_value": 29271949.72
+      },
+      {
+        "avg": 914.61,
+        "date": "2026-12-11",
+        "median": 347.79,
+        "category": "baseball",
+        "listings": 12607,
+        "floor_min": 200,
+        "total_value": 29350397.65
       }
     ]
   },
   "floor_baseball": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "categories": [
       {
-        "avg": 915.74,
-        "median": 348.06,
+        "avg": 914.61,
+        "median": 347.79,
         "category": "baseball",
-        "listings": 12436,
+        "listings": 12607,
         "floor_min": 200,
-        "total_value": 29271949.72
+        "total_value": 29350397.65
       }
     ]
   },
   "index_pokemon": {
     "series": [
-      {
-        "avg": 2146.11,
-        "date": "2026-09-11",
-        "median": 900.31,
-        "category": "pokemon",
-        "listings": 1887,
-        "floor_min": 200,
-        "total_value": 4838654.78
-      },
       {
         "avg": 2146.11,
         "date": "2026-09-12",
@@ -3520,19 +3511,28 @@
         "listings": 2797,
         "floor_min": 200,
         "total_value": 10695349.41
+      },
+      {
+        "avg": 3228.71,
+        "date": "2026-12-11",
+        "median": 797.13,
+        "category": "pokemon",
+        "listings": 2778,
+        "floor_min": 200,
+        "total_value": 10667523.02
       }
     ]
   },
   "floor_pokemon": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "categories": [
       {
-        "avg": 3216.98,
-        "median": 792.5,
+        "avg": 3228.71,
+        "median": 797.13,
         "category": "pokemon",
-        "listings": 2797,
+        "listings": 2778,
         "floor_min": 200,
-        "total_value": 10695349.41
+        "total_value": 10667523.02
       }
     ]
   }
