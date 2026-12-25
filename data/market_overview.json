@@ -1,15 +1,235 @@
 {
+  "movers": {
+    "movers": [
+      {
+        "n": 476,
+        "label": "bonds",
+        "category": "baseball",
+        "prev_avg": 612.97,
+        "direction": "down",
+        "pct_change": -3.08,
+        "current_avg": 594.09
+      },
+      {
+        "n": 476,
+        "label": "bonds",
+        "category": "baseball",
+        "prev_avg": 612.97,
+        "direction": "down",
+        "pct_change": -3.08,
+        "current_avg": 594.09
+      },
+      {
+        "n": 215,
+        "label": "beckham",
+        "category": "soccer",
+        "prev_avg": 855.65,
+        "direction": "down",
+        "pct_change": -2.7,
+        "current_avg": 832.54
+      },
+      {
+        "n": 215,
+        "label": "beckham",
+        "category": "soccer",
+        "prev_avg": 855.65,
+        "direction": "down",
+        "pct_change": -2.7,
+        "current_avg": 832.54
+      },
+      {
+        "n": 1034,
+        "label": "boxing",
+        "category": "combat",
+        "prev_avg": 915.35,
+        "direction": "flat",
+        "pct_change": 1.3,
+        "current_avg": 927.22
+      },
+      {
+        "n": 1034,
+        "label": "boxing",
+        "category": "combat",
+        "prev_avg": 915.35,
+        "direction": "flat",
+        "pct_change": 1.3,
+        "current_avg": 927.22
+      },
+      {
+        "n": 127,
+        "label": "soccer-rookie",
+        "category": "soccer",
+        "prev_avg": 416.92,
+        "direction": "up",
+        "pct_change": -0.69,
+        "current_avg": 414.05
+      },
+      {
+        "n": 127,
+        "label": "soccer-rookie",
+        "category": "soccer",
+        "prev_avg": 416.92,
+        "direction": "up",
+        "pct_change": -0.69,
+        "current_avg": 414.05
+      },
+      {
+        "n": 400,
+        "label": "bellingham",
+        "category": "soccer",
+        "prev_avg": 868.98,
+        "direction": "up",
+        "pct_change": -0.66,
+        "current_avg": 863.23
+      },
+      {
+        "n": 400,
+        "label": "bellingham",
+        "category": "soccer",
+        "prev_avg": 868.98,
+        "direction": "up",
+        "pct_change": -0.66,
+        "current_avg": 863.23
+      },
+      {
+        "n": 412,
+        "label": "peyton",
+        "category": "football",
+        "prev_avg": 493.14,
+        "direction": "down",
+        "pct_change": -0.51,
+        "current_avg": 490.63
+      },
+      {
+        "n": 412,
+        "label": "peyton",
+        "category": "football",
+        "prev_avg": 493.14,
+        "direction": "down",
+        "pct_change": -0.51,
+        "current_avg": 490.63
+      },
+      {
+        "n": 725,
+        "label": "pokemon-bgs10",
+        "category": "pokemon",
+        "prev_avg": 2697.43,
+        "direction": "up",
+        "pct_change": 0.45,
+        "current_avg": 2709.63
+      },
+      {
+        "n": 725,
+        "label": "pokemon-bgs10",
+        "category": "pokemon",
+        "prev_avg": 2697.43,
+        "direction": "up",
+        "pct_change": 0.45,
+        "current_avg": 2709.63
+      },
+      {
+        "n": 363,
+        "label": "yamal",
+        "category": "soccer",
+        "prev_avg": 538.01,
+        "direction": "up",
+        "pct_change": -0.44,
+        "current_avg": 535.64
+      },
+      {
+        "n": 363,
+        "label": "yamal",
+        "category": "soccer",
+        "prev_avg": 538.01,
+        "direction": "up",
+        "pct_change": -0.44,
+        "current_avg": 535.64
+      },
+      {
+        "n": 97,
+        "label": "saka",
+        "category": "soccer",
+        "prev_avg": 519.59,
+        "direction": "up",
+        "pct_change": 0.36,
+        "current_avg": 521.45
+      },
+      {
+        "n": 97,
+        "label": "saka",
+        "category": "soccer",
+        "prev_avg": 519.59,
+        "direction": "up",
+        "pct_change": 0.36,
+        "current_avg": 521.45
+      },
+      {
+        "n": 1657,
+        "label": "jordan",
+        "category": "basketball",
+        "prev_avg": 8745.74,
+        "direction": "up",
+        "pct_change": 0.28,
+        "current_avg": 8770.62
+      },
+      {
+        "n": 1657,
+        "label": "jordan",
+        "category": "basketball",
+        "prev_avg": 8745.74,
+        "direction": "up",
+        "pct_change": 0.28,
+        "current_avg": 8770.62
+      },
+      {
+        "n": 597,
+        "label": "caleb",
+        "category": "football",
+        "prev_avg": 403.5,
+        "direction": "up",
+        "pct_change": 0.24,
+        "current_avg": 404.48
+      },
+      {
+        "n": 230,
+        "label": "purdy",
+        "category": "football",
+        "prev_avg": 447.79,
+        "direction": "up",
+        "pct_change": 0.24,
+        "current_avg": 448.85
+      },
+      {
+        "n": 597,
+        "label": "caleb",
+        "category": "football",
+        "prev_avg": 403.5,
+        "direction": "up",
+        "pct_change": 0.24,
+        "current_avg": 404.48
+      },
+      {
+        "n": 230,
+        "label": "purdy",
+        "category": "football",
+        "prev_avg": 447.79,
+        "direction": "up",
+        "pct_change": 0.24,
+        "current_avg": 448.85
+      },
+      {
+        "n": 200,
+        "label": "marino",
+        "category": "football",
+        "prev_avg": 609.04,
+        "direction": "down",
+        "pct_change": -0.23,
+        "current_avg": 607.61
+      }
+    ]
+  },
   "index_basketball": {
     "series": [
-      {
-        "avg": 2056.99,
-        "date": "2026-09-25",
-        "median": 504.42,
-        "category": "basketball",
-        "listings": 7887,
-        "floor_min": 200,
-        "total_value": 19948591.23
-      },
       {
         "avg": 2055.02,
         "date": "2026-09-26",
@@ -792,6 +1012,2419 @@
         "listings": 12412,
         "floor_min": 200,
         "total_value": 37172276.5
+      }
+    ]
+  },
+  "floor_basketball": {
+    "as_of": "2026-12-24",
+    "categories": [
+      {
+        "avg": 2305.1,
+        "median": 491.9,
+        "category": "basketball",
+        "listings": 12412,
+        "floor_min": 200,
+        "total_value": 37172276.5
+      }
+    ]
+  },
+  "index_football": {
+    "series": [
+      {
+        "avg": 1148.55,
+        "date": "2026-09-26",
+        "median": 387.94,
+        "category": "football",
+        "listings": 6941,
+        "floor_min": 200,
+        "total_value": 12411168.49
+      },
+      {
+        "avg": 1148.99,
+        "date": "2026-09-27",
+        "median": 384.82,
+        "category": "football",
+        "listings": 6924,
+        "floor_min": 200,
+        "total_value": 12379995.01
+      },
+      {
+        "avg": 1127.7,
+        "date": "2026-09-28",
+        "median": 389.69,
+        "category": "football",
+        "listings": 7232,
+        "floor_min": 200,
+        "total_value": 12862745.85
+      },
+      {
+        "avg": 1130.3,
+        "date": "2026-09-29",
+        "median": 388.88,
+        "category": "football",
+        "listings": 7170,
+        "floor_min": 200,
+        "total_value": 12798127.34
+      },
+      {
+        "avg": 1132.39,
+        "date": "2026-09-30",
+        "median": 385.3,
+        "category": "football",
+        "listings": 7140,
+        "floor_min": 200,
+        "total_value": 12762238.84
+      },
+      {
+        "avg": 1137.89,
+        "date": "2026-10-01",
+        "median": 380.23,
+        "category": "football",
+        "listings": 7234,
+        "floor_min": 200,
+        "total_value": 12926084.99
+      },
+      {
+        "avg": 1141.74,
+        "date": "2026-10-02",
+        "median": 380.35,
+        "category": "football",
+        "listings": 7193,
+        "floor_min": 200,
+        "total_value": 12880568.7
+      },
+      {
+        "avg": 1142.69,
+        "date": "2026-10-03",
+        "median": 380.37,
+        "category": "football",
+        "listings": 7188,
+        "floor_min": 200,
+        "total_value": 12876746.2
+      },
+      {
+        "avg": 1106.01,
+        "date": "2026-10-04",
+        "median": 382.33,
+        "category": "football",
+        "listings": 7566,
+        "floor_min": 200,
+        "total_value": 13474155.08
+      },
+      {
+        "avg": 1120.1,
+        "date": "2026-10-05",
+        "median": 381.89,
+        "category": "football",
+        "listings": 7483,
+        "floor_min": 200,
+        "total_value": 13392763.19
+      },
+      {
+        "avg": 1124.9,
+        "date": "2026-10-06",
+        "median": 381.45,
+        "category": "football",
+        "listings": 7443,
+        "floor_min": 200,
+        "total_value": 13304878.71
+      },
+      {
+        "avg": 1127.55,
+        "date": "2026-10-07",
+        "median": 381.67,
+        "category": "football",
+        "listings": 7430,
+        "floor_min": 200,
+        "total_value": 13297812.94
+      },
+      {
+        "avg": 1133.45,
+        "date": "2026-10-08",
+        "median": 381.64,
+        "category": "football",
+        "listings": 7419,
+        "floor_min": 200,
+        "total_value": 13372237.44
+      },
+      {
+        "avg": 1133.68,
+        "date": "2026-10-09",
+        "median": 381.62,
+        "category": "football",
+        "listings": 7407,
+        "floor_min": 200,
+        "total_value": 13313967.82
+      },
+      {
+        "avg": 1090.96,
+        "date": "2026-10-10",
+        "median": 377.89,
+        "category": "football",
+        "listings": 7722,
+        "floor_min": 200,
+        "total_value": 13777040.22
+      },
+      {
+        "avg": 1094.3,
+        "date": "2026-10-11",
+        "median": 378.61,
+        "category": "football",
+        "listings": 7693,
+        "floor_min": 200,
+        "total_value": 13754557.9
+      },
+      {
+        "avg": 1106.52,
+        "date": "2026-10-12",
+        "median": 380.89,
+        "category": "football",
+        "listings": 7639,
+        "floor_min": 200,
+        "total_value": 13701688.08
+      },
+      {
+        "avg": 1109.09,
+        "date": "2026-10-13",
+        "median": 379.4,
+        "category": "football",
+        "listings": 7619,
+        "floor_min": 200,
+        "total_value": 13670965.81
+      },
+      {
+        "avg": 1115.73,
+        "date": "2026-10-14",
+        "median": 380.14,
+        "category": "football",
+        "listings": 7647,
+        "floor_min": 200,
+        "total_value": 13837254.39
+      },
+      {
+        "avg": 1858.05,
+        "date": "2026-10-15",
+        "median": 430.93,
+        "category": "football",
+        "listings": 9261,
+        "floor_min": 200,
+        "total_value": 34888407.72
+      },
+      {
+        "avg": 1088.04,
+        "date": "2026-10-16",
+        "median": 376.5,
+        "category": "football",
+        "listings": 7797,
+        "floor_min": 200,
+        "total_value": 14188078.04
+      },
+      {
+        "avg": 1091.62,
+        "date": "2026-10-17",
+        "median": 377.75,
+        "category": "football",
+        "listings": 7785,
+        "floor_min": 200,
+        "total_value": 14176356.56
+      },
+      {
+        "avg": 1794.79,
+        "date": "2026-10-18",
+        "median": 418.65,
+        "category": "football",
+        "listings": 9411,
+        "floor_min": 200,
+        "total_value": 35245196.36
+      },
+      {
+        "avg": 1817.84,
+        "date": "2026-10-19",
+        "median": 431.15,
+        "category": "football",
+        "listings": 9384,
+        "floor_min": 200,
+        "total_value": 35227404.64
+      },
+      {
+        "avg": 1112.78,
+        "date": "2026-10-20",
+        "median": 378.77,
+        "category": "football",
+        "listings": 7771,
+        "floor_min": 200,
+        "total_value": 14120378.94
+      },
+      {
+        "avg": 1829.03,
+        "date": "2026-10-21",
+        "median": 430.87,
+        "category": "football",
+        "listings": 9427,
+        "floor_min": 200,
+        "total_value": 35373875.01
+      },
+      {
+        "avg": 1089.36,
+        "date": "2026-10-22",
+        "median": 369.45,
+        "category": "football",
+        "listings": 7944,
+        "floor_min": 200,
+        "total_value": 14227507.22
+      },
+      {
+        "avg": 1090.79,
+        "date": "2026-10-23",
+        "median": 368.15,
+        "category": "football",
+        "listings": 7948,
+        "floor_min": 200,
+        "total_value": 14260201.39
+      },
+      {
+        "avg": 1791.12,
+        "date": "2026-10-24",
+        "median": 403.74,
+        "category": "football",
+        "listings": 9615,
+        "floor_min": 200,
+        "total_value": 35523574.09
+      },
+      {
+        "avg": 1792.35,
+        "date": "2026-10-25",
+        "median": 403.39,
+        "category": "football",
+        "listings": 9610,
+        "floor_min": 200,
+        "total_value": 35521759.09
+      },
+      {
+        "avg": 1099.45,
+        "date": "2026-10-26",
+        "median": 372.08,
+        "category": "football",
+        "listings": 8000,
+        "floor_min": 200,
+        "total_value": 14358012.8
+      },
+      {
+        "avg": 1100.02,
+        "date": "2026-10-27",
+        "median": 372.28,
+        "category": "football",
+        "listings": 7980,
+        "floor_min": 200,
+        "total_value": 14331673.98
+      },
+      {
+        "avg": 1085.44,
+        "date": "2026-10-28",
+        "median": 377.2,
+        "category": "football",
+        "listings": 8159,
+        "floor_min": 200,
+        "total_value": 14824425.63
+      },
+      {
+        "avg": 1753.41,
+        "date": "2026-10-29",
+        "median": 417.96,
+        "category": "football",
+        "listings": 9879,
+        "floor_min": 200,
+        "total_value": 36192695.23
+      },
+      {
+        "avg": 1754.92,
+        "date": "2026-10-30",
+        "median": 418.4,
+        "category": "football",
+        "listings": 9865,
+        "floor_min": 200,
+        "total_value": 36185249.73
+      },
+      {
+        "avg": 1758.3,
+        "date": "2026-10-31",
+        "median": 418.84,
+        "category": "football",
+        "listings": 9859,
+        "floor_min": 200,
+        "total_value": 36179350.23
+      },
+      {
+        "avg": 1754.95,
+        "date": "2026-11-01",
+        "median": 419.34,
+        "category": "football",
+        "listings": 10015,
+        "floor_min": 200,
+        "total_value": 36374029.44
+      },
+      {
+        "avg": 1766.41,
+        "date": "2026-11-02",
+        "median": 425.67,
+        "category": "football",
+        "listings": 9994,
+        "floor_min": 200,
+        "total_value": 36357333.09
+      },
+      {
+        "avg": 1701.55,
+        "date": "2026-11-03",
+        "median": 406.15,
+        "category": "football",
+        "listings": 10295,
+        "floor_min": 200,
+        "total_value": 36842811.98
+      },
+      {
+        "avg": 1702.52,
+        "date": "2026-11-04",
+        "median": 410.22,
+        "category": "football",
+        "listings": 10341,
+        "floor_min": 200,
+        "total_value": 36900666.85
+      },
+      {
+        "avg": 1707.24,
+        "date": "2026-11-05",
+        "median": 412.58,
+        "category": "football",
+        "listings": 10315,
+        "floor_min": 200,
+        "total_value": 36883660.48
+      },
+      {
+        "avg": 1709.84,
+        "date": "2026-11-06",
+        "median": 412.83,
+        "category": "football",
+        "listings": 10301,
+        "floor_min": 200,
+        "total_value": 36876083.8
+      },
+      {
+        "avg": 1715.17,
+        "date": "2026-11-07",
+        "median": 413.25,
+        "category": "football",
+        "listings": 10394,
+        "floor_min": 200,
+        "total_value": 37230433.96
+      },
+      {
+        "avg": 1715.68,
+        "date": "2026-11-08",
+        "median": 413.42,
+        "category": "football",
+        "listings": 10381,
+        "floor_min": 200,
+        "total_value": 37222242.37
+      },
+      {
+        "avg": 1693.76,
+        "date": "2026-11-09",
+        "median": 419.45,
+        "category": "football",
+        "listings": 10625,
+        "floor_min": 200,
+        "total_value": 37572547.12
+      },
+      {
+        "avg": 1701.47,
+        "date": "2026-11-10",
+        "median": 420.44,
+        "category": "football",
+        "listings": 10628,
+        "floor_min": 200,
+        "total_value": 37573950.96
+      },
+      {
+        "avg": 1701.98,
+        "date": "2026-11-11",
+        "median": 420.45,
+        "category": "football",
+        "listings": 10607,
+        "floor_min": 200,
+        "total_value": 37547023.19
+      },
+      {
+        "avg": 1703.2,
+        "date": "2026-11-12",
+        "median": 420.7,
+        "category": "football",
+        "listings": 10599,
+        "floor_min": 200,
+        "total_value": 37544036.19
+      },
+      {
+        "avg": 1712.69,
+        "date": "2026-11-13",
+        "median": 420.68,
+        "category": "football",
+        "listings": 10772,
+        "floor_min": 200,
+        "total_value": 38144520.71
+      },
+      {
+        "avg": 1713.11,
+        "date": "2026-11-14",
+        "median": 420.82,
+        "category": "football",
+        "listings": 10761,
+        "floor_min": 200,
+        "total_value": 38139992.23
+      },
+      {
+        "avg": 1714.45,
+        "date": "2026-11-15",
+        "median": 420.82,
+        "category": "football",
+        "listings": 10747,
+        "floor_min": 200,
+        "total_value": 38132452.25
+      },
+      {
+        "avg": 1712.53,
+        "date": "2026-11-16",
+        "median": 420.92,
+        "category": "football",
+        "listings": 10842,
+        "floor_min": 200,
+        "total_value": 38169727.65
+      },
+      {
+        "avg": 1712.72,
+        "date": "2026-11-17",
+        "median": 420.92,
+        "category": "football",
+        "listings": 10832,
+        "floor_min": 200,
+        "total_value": 38162860.52
+      },
+      {
+        "avg": 1713.04,
+        "date": "2026-11-18",
+        "median": 420.67,
+        "category": "football",
+        "listings": 10820,
+        "floor_min": 200,
+        "total_value": 38157035.02
+      },
+      {
+        "avg": 1722.84,
+        "date": "2026-11-19",
+        "median": 422.8,
+        "category": "football",
+        "listings": 10996,
+        "floor_min": 200,
+        "total_value": 38698616.74
+      },
+      {
+        "avg": 1721.54,
+        "date": "2026-11-20",
+        "median": 422.92,
+        "category": "football",
+        "listings": 11023,
+        "floor_min": 200,
+        "total_value": 38729322.07
+      },
+      {
+        "avg": 1662.58,
+        "date": "2026-11-21",
+        "median": 410.02,
+        "category": "football",
+        "listings": 11290,
+        "floor_min": 200,
+        "total_value": 39220695.11
+      },
+      {
+        "avg": 1662.2,
+        "date": "2026-11-22",
+        "median": 411.67,
+        "category": "football",
+        "listings": 11414,
+        "floor_min": 200,
+        "total_value": 39281122.09
+      },
+      {
+        "avg": 1684.52,
+        "date": "2026-11-23",
+        "median": 423.77,
+        "category": "football",
+        "listings": 11345,
+        "floor_min": 200,
+        "total_value": 39235278.32
+      },
+      {
+        "avg": 1686.66,
+        "date": "2026-11-24",
+        "median": 419.92,
+        "category": "football",
+        "listings": 11313,
+        "floor_min": 200,
+        "total_value": 39148153.82
+      },
+      {
+        "avg": 1687.26,
+        "date": "2026-11-25",
+        "median": 421.79,
+        "category": "football",
+        "listings": 11438,
+        "floor_min": 200,
+        "total_value": 39425123.88
+      },
+      {
+        "avg": 1687.95,
+        "date": "2026-11-26",
+        "median": 419.99,
+        "category": "football",
+        "listings": 11450,
+        "floor_min": 200,
+        "total_value": 39438837.98
+      },
+      {
+        "avg": 1639.47,
+        "date": "2026-11-27",
+        "median": 408.24,
+        "category": "football",
+        "listings": 11687,
+        "floor_min": 200,
+        "total_value": 39735120.92
+      },
+      {
+        "avg": 1634.67,
+        "date": "2026-11-28",
+        "median": 407.23,
+        "category": "football",
+        "listings": 11885,
+        "floor_min": 200,
+        "total_value": 39826399.48
+      },
+      {
+        "avg": 1637.87,
+        "date": "2026-11-29",
+        "median": 407.78,
+        "category": "football",
+        "listings": 11858,
+        "floor_min": 200,
+        "total_value": 39812451.95
+      },
+      {
+        "avg": 1658.08,
+        "date": "2026-11-30",
+        "median": 419.79,
+        "category": "football",
+        "listings": 11772,
+        "floor_min": 200,
+        "total_value": 39758358.62
+      },
+      {
+        "avg": 1659.07,
+        "date": "2026-12-01",
+        "median": 419.69,
+        "category": "football",
+        "listings": 11937,
+        "floor_min": 200,
+        "total_value": 40079698.94
+      },
+      {
+        "avg": 1659.98,
+        "date": "2026-12-02",
+        "median": 420.04,
+        "category": "football",
+        "listings": 11944,
+        "floor_min": 200,
+        "total_value": 40069026.23
+      },
+      {
+        "avg": 1607.44,
+        "date": "2026-12-03",
+        "median": 411.58,
+        "category": "football",
+        "listings": 12142,
+        "floor_min": 200,
+        "total_value": 40431301.43
+      },
+      {
+        "avg": 1606.17,
+        "date": "2026-12-04",
+        "median": 414.1,
+        "category": "football",
+        "listings": 12338,
+        "floor_min": 200,
+        "total_value": 40542175.52
+      },
+      {
+        "avg": 1606.56,
+        "date": "2026-12-05",
+        "median": 414,
+        "category": "football",
+        "listings": 12326,
+        "floor_min": 200,
+        "total_value": 40535084.23
+      },
+      {
+        "avg": 1609.73,
+        "date": "2026-12-06",
+        "median": 414.76,
+        "category": "football",
+        "listings": 12307,
+        "floor_min": 200,
+        "total_value": 40524796.1
+      },
+      {
+        "avg": 1762.99,
+        "date": "2026-12-08",
+        "median": 368.62,
+        "category": "football",
+        "listings": 10313,
+        "floor_min": 200,
+        "total_value": 35603058.79
+      },
+      {
+        "avg": 1764.53,
+        "date": "2026-12-09",
+        "median": 369.12,
+        "category": "football",
+        "listings": 10305,
+        "floor_min": 200,
+        "total_value": 35599731.35
+      },
+      {
+        "avg": 1758.83,
+        "date": "2026-12-10",
+        "median": 369.17,
+        "category": "football",
+        "listings": 10527,
+        "floor_min": 200,
+        "total_value": 35702331.03
+      },
+      {
+        "avg": 1759.27,
+        "date": "2026-12-11",
+        "median": 369.12,
+        "category": "football",
+        "listings": 10509,
+        "floor_min": 200,
+        "total_value": 35691064.53
+      },
+      {
+        "avg": 1759.44,
+        "date": "2026-12-12",
+        "median": 369.17,
+        "category": "football",
+        "listings": 10503,
+        "floor_min": 200,
+        "total_value": 35686183.78
+      },
+      {
+        "avg": 1768.94,
+        "date": "2026-12-13",
+        "median": 369.3,
+        "category": "football",
+        "listings": 10645,
+        "floor_min": 200,
+        "total_value": 36069539.94
+      },
+      {
+        "avg": 1769.35,
+        "date": "2026-12-14",
+        "median": 369.57,
+        "category": "football",
+        "listings": 10625,
+        "floor_min": 200,
+        "total_value": 36067738.18
+      },
+      {
+        "avg": 1769.62,
+        "date": "2026-12-15",
+        "median": 369.57,
+        "category": "football",
+        "listings": 10618,
+        "floor_min": 200,
+        "total_value": 36064797.68
+      },
+      {
+        "avg": 1763.79,
+        "date": "2026-12-16",
+        "median": 368.39,
+        "category": "football",
+        "listings": 10843,
+        "floor_min": 200,
+        "total_value": 36198589.48
+      },
+      {
+        "avg": 1764.44,
+        "date": "2026-12-17",
+        "median": 368.37,
+        "category": "football",
+        "listings": 10809,
+        "floor_min": 200,
+        "total_value": 36164852.45
+      },
+      {
+        "avg": 1764.89,
+        "date": "2026-12-18",
+        "median": 368.12,
+        "category": "football",
+        "listings": 10797,
+        "floor_min": 200,
+        "total_value": 36159368.36
+      },
+      {
+        "avg": 1762.04,
+        "date": "2026-12-19",
+        "median": 368.12,
+        "category": "football",
+        "listings": 10905,
+        "floor_min": 200,
+        "total_value": 36234806
+      },
+      {
+        "avg": 1761.36,
+        "date": "2026-12-20",
+        "median": 368.12,
+        "category": "football",
+        "listings": 10930,
+        "floor_min": 200,
+        "total_value": 36256799.82
+      },
+      {
+        "avg": 1756.99,
+        "date": "2026-12-23",
+        "median": 367.47,
+        "category": "football",
+        "listings": 11110,
+        "floor_min": 200,
+        "total_value": 36329589.36
+      },
+      {
+        "avg": 1757.15,
+        "date": "2026-12-24",
+        "median": 366.42,
+        "category": "football",
+        "listings": 11088,
+        "floor_min": 200,
+        "total_value": 36316055.97
+      }
+    ]
+  },
+  "floor_football": {
+    "as_of": "2026-12-24",
+    "categories": [
+      {
+        "avg": 1757.15,
+        "median": 366.42,
+        "category": "football",
+        "listings": 11088,
+        "floor_min": 200,
+        "total_value": 36316055.97
+      }
+    ]
+  },
+  "index_baseball": {
+    "series": [
+      {
+        "avg": 814.24,
+        "date": "2026-09-26",
+        "median": 352.71,
+        "category": "baseball",
+        "listings": 8400,
+        "floor_min": 200,
+        "total_value": 14976024.62
+      },
+      {
+        "avg": 815.7,
+        "date": "2026-09-27",
+        "median": 352.49,
+        "category": "baseball",
+        "listings": 8371,
+        "floor_min": 200,
+        "total_value": 14960468.45
+      },
+      {
+        "avg": 811.35,
+        "date": "2026-09-28",
+        "median": 353.55,
+        "category": "baseball",
+        "listings": 8380,
+        "floor_min": 200,
+        "total_value": 15190226.26
+      },
+      {
+        "avg": 809.64,
+        "date": "2026-09-29",
+        "median": 353.39,
+        "category": "baseball",
+        "listings": 8746,
+        "floor_min": 200,
+        "total_value": 15382800.89
+      },
+      {
+        "avg": 813.43,
+        "date": "2026-09-30",
+        "median": 354.48,
+        "category": "baseball",
+        "listings": 8660,
+        "floor_min": 200,
+        "total_value": 15335018.93
+      },
+      {
+        "avg": 814.66,
+        "date": "2026-10-01",
+        "median": 355.24,
+        "category": "baseball",
+        "listings": 8631,
+        "floor_min": 200,
+        "total_value": 15309954.78
+      },
+      {
+        "avg": 810.48,
+        "date": "2026-10-02",
+        "median": 354.81,
+        "category": "baseball",
+        "listings": 8735,
+        "floor_min": 200,
+        "total_value": 15519553.24
+      },
+      {
+        "avg": 811.26,
+        "date": "2026-10-03",
+        "median": 354.81,
+        "category": "baseball",
+        "listings": 8721,
+        "floor_min": 200,
+        "total_value": 15507692.97
+      },
+      {
+        "avg": 811.85,
+        "date": "2026-10-04",
+        "median": 354.72,
+        "category": "baseball",
+        "listings": 8734,
+        "floor_min": 200,
+        "total_value": 15505440.02
+      },
+      {
+        "avg": 807.17,
+        "date": "2026-10-05",
+        "median": 354.46,
+        "category": "baseball",
+        "listings": 8841,
+        "floor_min": 200,
+        "total_value": 15547122.75
+      },
+      {
+        "avg": 808.04,
+        "date": "2026-10-06",
+        "median": 354.62,
+        "category": "baseball",
+        "listings": 8843,
+        "floor_min": 200,
+        "total_value": 15543310.68
+      },
+      {
+        "avg": 807.19,
+        "date": "2026-10-07",
+        "median": 354.36,
+        "category": "baseball",
+        "listings": 8827,
+        "floor_min": 200,
+        "total_value": 15470324.69
+      },
+      {
+        "avg": 812.26,
+        "date": "2026-10-08",
+        "median": 354.43,
+        "category": "baseball",
+        "listings": 8897,
+        "floor_min": 200,
+        "total_value": 15783106.86
+      },
+      {
+        "avg": 812.66,
+        "date": "2026-10-09",
+        "median": 354.42,
+        "category": "baseball",
+        "listings": 8883,
+        "floor_min": 200,
+        "total_value": 15777236.37
+      },
+      {
+        "avg": 813.14,
+        "date": "2026-10-10",
+        "median": 354.42,
+        "category": "baseball",
+        "listings": 8878,
+        "floor_min": 200,
+        "total_value": 15775260.88
+      },
+      {
+        "avg": 801.14,
+        "date": "2026-10-11",
+        "median": 352.93,
+        "category": "baseball",
+        "listings": 9192,
+        "floor_min": 200,
+        "total_value": 16307368.86
+      },
+      {
+        "avg": 802.31,
+        "date": "2026-10-12",
+        "median": 354.33,
+        "category": "baseball",
+        "listings": 9164,
+        "floor_min": 200,
+        "total_value": 16285085.88
+      },
+      {
+        "avg": 802.1,
+        "date": "2026-10-13",
+        "median": 354.18,
+        "category": "baseball",
+        "listings": 9136,
+        "floor_min": 200,
+        "total_value": 16216114.57
+      },
+      {
+        "avg": 809.3,
+        "date": "2026-10-14",
+        "median": 354.1,
+        "category": "baseball",
+        "listings": 9215,
+        "floor_min": 200,
+        "total_value": 16655889.21
+      },
+      {
+        "avg": 894.61,
+        "date": "2026-10-15",
+        "median": 355.55,
+        "category": "baseball",
+        "listings": 11142,
+        "floor_min": 200,
+        "total_value": 26319775.5
+      },
+      {
+        "avg": 810.47,
+        "date": "2026-10-16",
+        "median": 353.94,
+        "category": "baseball",
+        "listings": 9170,
+        "floor_min": 200,
+        "total_value": 16590768.34
+      },
+      {
+        "avg": 803.72,
+        "date": "2026-10-17",
+        "median": 354.11,
+        "category": "baseball",
+        "listings": 9397,
+        "floor_min": 200,
+        "total_value": 17007727.2
+      },
+      {
+        "avg": 886.07,
+        "date": "2026-10-18",
+        "median": 355.08,
+        "category": "baseball",
+        "listings": 11410,
+        "floor_min": 200,
+        "total_value": 26743960.57
+      },
+      {
+        "avg": 887.88,
+        "date": "2026-10-19",
+        "median": 355.21,
+        "category": "baseball",
+        "listings": 11362,
+        "floor_min": 200,
+        "total_value": 26704784.66
+      },
+      {
+        "avg": 813.9,
+        "date": "2026-10-20",
+        "median": 354.47,
+        "category": "baseball",
+        "listings": 9448,
+        "floor_min": 200,
+        "total_value": 17384769.93
+      },
+      {
+        "avg": 894.39,
+        "date": "2026-10-21",
+        "median": 355.23,
+        "category": "baseball",
+        "listings": 11444,
+        "floor_min": 200,
+        "total_value": 27206419.75
+      },
+      {
+        "avg": 813.79,
+        "date": "2026-10-22",
+        "median": 353.96,
+        "category": "baseball",
+        "listings": 9414,
+        "floor_min": 200,
+        "total_value": 17325763.81
+      },
+      {
+        "avg": 804.8,
+        "date": "2026-10-23",
+        "median": 352.51,
+        "category": "baseball",
+        "listings": 9672,
+        "floor_min": 200,
+        "total_value": 17678366.5
+      },
+      {
+        "avg": 883.94,
+        "date": "2026-10-24",
+        "median": 354.96,
+        "category": "baseball",
+        "listings": 11785,
+        "floor_min": 200,
+        "total_value": 27619297.39
+      },
+      {
+        "avg": 884.18,
+        "date": "2026-10-25",
+        "median": 355,
+        "category": "baseball",
+        "listings": 11773,
+        "floor_min": 200,
+        "total_value": 27607612.91
+      },
+      {
+        "avg": 807.02,
+        "date": "2026-10-26",
+        "median": 353.1,
+        "category": "baseball",
+        "listings": 9712,
+        "floor_min": 200,
+        "total_value": 17688872.6
+      },
+      {
+        "avg": 806.55,
+        "date": "2026-10-27",
+        "median": 353.08,
+        "category": "baseball",
+        "listings": 9687,
+        "floor_min": 200,
+        "total_value": 17631790.36
+      },
+      {
+        "avg": 807.33,
+        "date": "2026-10-28",
+        "median": 353.36,
+        "category": "baseball",
+        "listings": 9673,
+        "floor_min": 200,
+        "total_value": 17626425.67
+      },
+      {
+        "avg": 883.84,
+        "date": "2026-10-29",
+        "median": 353.89,
+        "category": "baseball",
+        "listings": 12217,
+        "floor_min": 200,
+        "total_value": 28088597.17
+      },
+      {
+        "avg": 882.73,
+        "date": "2026-10-30",
+        "median": 354.21,
+        "category": "baseball",
+        "listings": 12335,
+        "floor_min": 200,
+        "total_value": 28171819.51
+      },
+      {
+        "avg": 883.23,
+        "date": "2026-10-31",
+        "median": 354.31,
+        "category": "baseball",
+        "listings": 12321,
+        "floor_min": 200,
+        "total_value": 28165827.51
+      },
+      {
+        "avg": 888.92,
+        "date": "2026-11-01",
+        "median": 354.8,
+        "category": "baseball",
+        "listings": 12425,
+        "floor_min": 200,
+        "total_value": 28769721.36
+      },
+      {
+        "avg": 889.94,
+        "date": "2026-11-02",
+        "median": 355.23,
+        "category": "baseball",
+        "listings": 12408,
+        "floor_min": 200,
+        "total_value": 28756265.96
+      },
+      {
+        "avg": 890.3,
+        "date": "2026-11-03",
+        "median": 355.08,
+        "category": "baseball",
+        "listings": 12384,
+        "floor_min": 200,
+        "total_value": 28735174.14
+      },
+      {
+        "avg": 883.5,
+        "date": "2026-11-04",
+        "median": 353.6,
+        "category": "baseball",
+        "listings": 12730,
+        "floor_min": 200,
+        "total_value": 29221210.56
+      },
+      {
+        "avg": 883.87,
+        "date": "2026-11-05",
+        "median": 352.77,
+        "category": "baseball",
+        "listings": 12793,
+        "floor_min": 200,
+        "total_value": 29252711.32
+      },
+      {
+        "avg": 884.57,
+        "date": "2026-11-06",
+        "median": 353.1,
+        "category": "baseball",
+        "listings": 12773,
+        "floor_min": 200,
+        "total_value": 29245709.07
+      },
+      {
+        "avg": 885.93,
+        "date": "2026-11-07",
+        "median": 353.64,
+        "category": "baseball",
+        "listings": 12888,
+        "floor_min": 200,
+        "total_value": 29557339.61
+      },
+      {
+        "avg": 886.43,
+        "date": "2026-11-08",
+        "median": 354.36,
+        "category": "baseball",
+        "listings": 12885,
+        "floor_min": 200,
+        "total_value": 29562844.9
+      },
+      {
+        "avg": 887.01,
+        "date": "2026-11-09",
+        "median": 354.43,
+        "category": "baseball",
+        "listings": 12850,
+        "floor_min": 200,
+        "total_value": 29548431.22
+      },
+      {
+        "avg": 880.65,
+        "date": "2026-11-10",
+        "median": 354.95,
+        "category": "baseball",
+        "listings": 13030,
+        "floor_min": 200,
+        "total_value": 29867445.01
+      },
+      {
+        "avg": 879.15,
+        "date": "2026-11-11",
+        "median": 354.64,
+        "category": "baseball",
+        "listings": 13140,
+        "floor_min": 200,
+        "total_value": 29912211.58
+      },
+      {
+        "avg": 879.45,
+        "date": "2026-11-12",
+        "median": 354.6,
+        "category": "baseball",
+        "listings": 13124,
+        "floor_min": 200,
+        "total_value": 29892389.09
+      },
+      {
+        "avg": 879.65,
+        "date": "2026-11-13",
+        "median": 354.58,
+        "category": "baseball",
+        "listings": 13160,
+        "floor_min": 200,
+        "total_value": 29928885.58
+      },
+      {
+        "avg": 880.04,
+        "date": "2026-11-14",
+        "median": 354.47,
+        "category": "baseball",
+        "listings": 13186,
+        "floor_min": 200,
+        "total_value": 29961913.77
+      },
+      {
+        "avg": 880.09,
+        "date": "2026-11-15",
+        "median": 354.61,
+        "category": "baseball",
+        "listings": 13177,
+        "floor_min": 200,
+        "total_value": 29957683.27
+      },
+      {
+        "avg": 880.41,
+        "date": "2026-11-16",
+        "median": 354.46,
+        "category": "baseball",
+        "listings": 13163,
+        "floor_min": 200,
+        "total_value": 29942582.62
+      },
+      {
+        "avg": 878.57,
+        "date": "2026-11-17",
+        "median": 354.37,
+        "category": "baseball",
+        "listings": 13264,
+        "floor_min": 200,
+        "total_value": 29983649.64
+      },
+      {
+        "avg": 878.65,
+        "date": "2026-11-18",
+        "median": 354.5,
+        "category": "baseball",
+        "listings": 13257,
+        "floor_min": 200,
+        "total_value": 29980398.48
+      },
+      {
+        "avg": 880.27,
+        "date": "2026-11-19",
+        "median": 354.44,
+        "category": "baseball",
+        "listings": 13386,
+        "floor_min": 200,
+        "total_value": 30401146.46
+      },
+      {
+        "avg": 880.55,
+        "date": "2026-11-20",
+        "median": 354.38,
+        "category": "baseball",
+        "listings": 13403,
+        "floor_min": 200,
+        "total_value": 30422336.47
+      },
+      {
+        "avg": 880.62,
+        "date": "2026-11-21",
+        "median": 354.38,
+        "category": "baseball",
+        "listings": 13397,
+        "floor_min": 200,
+        "total_value": 30420251.98
+      },
+      {
+        "avg": 875.72,
+        "date": "2026-11-22",
+        "median": 354.81,
+        "category": "baseball",
+        "listings": 13749,
+        "floor_min": 200,
+        "total_value": 31072532.5
+      },
+      {
+        "avg": 876.44,
+        "date": "2026-11-23",
+        "median": 355.15,
+        "category": "baseball",
+        "listings": 13843,
+        "floor_min": 200,
+        "total_value": 31145309.14
+      },
+      {
+        "avg": 876.12,
+        "date": "2026-11-24",
+        "median": 354.55,
+        "category": "baseball",
+        "listings": 13811,
+        "floor_min": 200,
+        "total_value": 31120617.89
+      },
+      {
+        "avg": 891.57,
+        "date": "2026-11-25",
+        "median": 354.67,
+        "category": "baseball",
+        "listings": 13898,
+        "floor_min": 200,
+        "total_value": 32438377.26
+      },
+      {
+        "avg": 892.26,
+        "date": "2026-11-26",
+        "median": 354.4,
+        "category": "baseball",
+        "listings": 13901,
+        "floor_min": 200,
+        "total_value": 32448618.25
+      },
+      {
+        "avg": 892.65,
+        "date": "2026-11-27",
+        "median": 354.63,
+        "category": "baseball",
+        "listings": 13891,
+        "floor_min": 200,
+        "total_value": 32439378.71
+      },
+      {
+        "avg": 880.74,
+        "date": "2026-11-28",
+        "median": 355.26,
+        "category": "baseball",
+        "listings": 14181,
+        "floor_min": 200,
+        "total_value": 32722123.64
+      },
+      {
+        "avg": 881.5,
+        "date": "2026-11-29",
+        "median": 354.03,
+        "category": "baseball",
+        "listings": 14366,
+        "floor_min": 200,
+        "total_value": 32832729.86
+      },
+      {
+        "avg": 884.4,
+        "date": "2026-11-30",
+        "median": 354.11,
+        "category": "baseball",
+        "listings": 14297,
+        "floor_min": 200,
+        "total_value": 32787620.45
+      },
+      {
+        "avg": 885.89,
+        "date": "2026-12-01",
+        "median": 354.32,
+        "category": "baseball",
+        "listings": 14417,
+        "floor_min": 200,
+        "total_value": 33091619.59
+      },
+      {
+        "avg": 886.21,
+        "date": "2026-12-02",
+        "median": 354.59,
+        "category": "baseball",
+        "listings": 14429,
+        "floor_min": 200,
+        "total_value": 33106166.02
+      },
+      {
+        "avg": 886.43,
+        "date": "2026-12-03",
+        "median": 354.62,
+        "category": "baseball",
+        "listings": 14416,
+        "floor_min": 200,
+        "total_value": 33101230.26
+      },
+      {
+        "avg": 885.95,
+        "date": "2026-12-04",
+        "median": 353.38,
+        "category": "baseball",
+        "listings": 14759,
+        "floor_min": 200,
+        "total_value": 33915220.57
+      },
+      {
+        "avg": 888.39,
+        "date": "2026-12-05",
+        "median": 354.04,
+        "category": "baseball",
+        "listings": 14966,
+        "floor_min": 200,
+        "total_value": 34043538.55
+      },
+      {
+        "avg": 888.29,
+        "date": "2026-12-06",
+        "median": 353.62,
+        "category": "baseball",
+        "listings": 14924,
+        "floor_min": 200,
+        "total_value": 33999161.55
+      },
+      {
+        "avg": 921.02,
+        "date": "2026-12-08",
+        "median": 347.92,
+        "category": "baseball",
+        "listings": 12311,
+        "floor_min": 200,
+        "total_value": 29036819.6
+      },
+      {
+        "avg": 921.14,
+        "date": "2026-12-09",
+        "median": 348.05,
+        "category": "baseball",
+        "listings": 12301,
+        "floor_min": 200,
+        "total_value": 29032074.11
+      },
+      {
+        "avg": 915.74,
+        "date": "2026-12-10",
+        "median": 348.06,
+        "category": "baseball",
+        "listings": 12436,
+        "floor_min": 200,
+        "total_value": 29271949.72
+      },
+      {
+        "avg": 914.61,
+        "date": "2026-12-11",
+        "median": 347.79,
+        "category": "baseball",
+        "listings": 12607,
+        "floor_min": 200,
+        "total_value": 29350397.65
+      },
+      {
+        "avg": 914.77,
+        "date": "2026-12-12",
+        "median": 347.54,
+        "category": "baseball",
+        "listings": 12594,
+        "floor_min": 200,
+        "total_value": 29342890.27
+      },
+      {
+        "avg": 914.33,
+        "date": "2026-12-13",
+        "median": 347.51,
+        "category": "baseball",
+        "listings": 12627,
+        "floor_min": 200,
+        "total_value": 29352603.35
+      },
+      {
+        "avg": 915.11,
+        "date": "2026-12-14",
+        "median": 347.69,
+        "category": "baseball",
+        "listings": 12612,
+        "floor_min": 200,
+        "total_value": 29337597.22
+      },
+      {
+        "avg": 915.59,
+        "date": "2026-12-15",
+        "median": 347.69,
+        "category": "baseball",
+        "listings": 12604,
+        "floor_min": 200,
+        "total_value": 29328789.22
+      },
+      {
+        "avg": 910.55,
+        "date": "2026-12-16",
+        "median": 347.44,
+        "category": "baseball",
+        "listings": 12703,
+        "floor_min": 200,
+        "total_value": 29677578.74
+      },
+      {
+        "avg": 909.68,
+        "date": "2026-12-17",
+        "median": 347.48,
+        "category": "baseball",
+        "listings": 12842,
+        "floor_min": 200,
+        "total_value": 29751804.71
+      },
+      {
+        "avg": 910.23,
+        "date": "2026-12-18",
+        "median": 347.59,
+        "category": "baseball",
+        "listings": 12830,
+        "floor_min": 200,
+        "total_value": 29744929.65
+      },
+      {
+        "avg": 910.27,
+        "date": "2026-12-19",
+        "median": 347.59,
+        "category": "baseball",
+        "listings": 12827,
+        "floor_min": 200,
+        "total_value": 29743838.15
+      },
+      {
+        "avg": 910.47,
+        "date": "2026-12-20",
+        "median": 347.59,
+        "category": "baseball",
+        "listings": 12825,
+        "floor_min": 200,
+        "total_value": 29741723.93
+      },
+      {
+        "avg": 913.07,
+        "date": "2026-12-23",
+        "median": 348.17,
+        "category": "baseball",
+        "listings": 13152,
+        "floor_min": 200,
+        "total_value": 30337366.16
+      },
+      {
+        "avg": 912.64,
+        "date": "2026-12-24",
+        "median": 348.18,
+        "category": "baseball",
+        "listings": 13141,
+        "floor_min": 200,
+        "total_value": 30322881.11
+      }
+    ]
+  },
+  "floor_baseball": {
+    "as_of": "2026-12-24",
+    "categories": [
+      {
+        "avg": 912.64,
+        "median": 348.18,
+        "category": "baseball",
+        "listings": 13141,
+        "floor_min": 200,
+        "total_value": 30322881.11
+      }
+    ]
+  },
+  "index_pokemon": {
+    "series": [
+      {
+        "avg": 2129.76,
+        "date": "2026-09-26",
+        "median": 908.77,
+        "category": "pokemon",
+        "listings": 2050,
+        "floor_min": 200,
+        "total_value": 5209380.24
+      },
+      {
+        "avg": 2107.98,
+        "date": "2026-09-27",
+        "median": 887.37,
+        "category": "pokemon",
+        "listings": 2232,
+        "floor_min": 200,
+        "total_value": 5672972.43
+      },
+      {
+        "avg": 2120.63,
+        "date": "2026-09-28",
+        "median": 890.5,
+        "category": "pokemon",
+        "listings": 2193,
+        "floor_min": 200,
+        "total_value": 5597575.26
+      },
+      {
+        "avg": 2128.48,
+        "date": "2026-09-29",
+        "median": 901.64,
+        "category": "pokemon",
+        "listings": 2180,
+        "floor_min": 200,
+        "total_value": 5573919.25
+      },
+      {
+        "avg": 2133.9,
+        "date": "2026-09-30",
+        "median": 900.69,
+        "category": "pokemon",
+        "listings": 2170,
+        "floor_min": 200,
+        "total_value": 5555946.75
+      },
+      {
+        "avg": 2134.87,
+        "date": "2026-10-01",
+        "median": 901.31,
+        "category": "pokemon",
+        "listings": 2152,
+        "floor_min": 200,
+        "total_value": 5503171.76
+      },
+      {
+        "avg": 2133.38,
+        "date": "2026-10-02",
+        "median": 899.74,
+        "category": "pokemon",
+        "listings": 2146,
+        "floor_min": 200,
+        "total_value": 5476702.76
+      },
+      {
+        "avg": 2289.32,
+        "date": "2026-10-03",
+        "median": 909.99,
+        "category": "pokemon",
+        "listings": 2328,
+        "floor_min": 200,
+        "total_value": 6203871.61
+      },
+      {
+        "avg": 2292.15,
+        "date": "2026-10-04",
+        "median": 910.62,
+        "category": "pokemon",
+        "listings": 2310,
+        "floor_min": 200,
+        "total_value": 6163013.29
+      },
+      {
+        "avg": 2264.33,
+        "date": "2026-10-05",
+        "median": 902.49,
+        "category": "pokemon",
+        "listings": 2283,
+        "floor_min": 200,
+        "total_value": 6048842.79
+      },
+      {
+        "avg": 2258.56,
+        "date": "2026-10-06",
+        "median": 902.49,
+        "category": "pokemon",
+        "listings": 2277,
+        "floor_min": 200,
+        "total_value": 6001560.79
+      },
+      {
+        "avg": 2253.81,
+        "date": "2026-10-07",
+        "median": 902.48,
+        "category": "pokemon",
+        "listings": 2270,
+        "floor_min": 200,
+        "total_value": 5983532.79
+      },
+      {
+        "avg": 2262.39,
+        "date": "2026-10-08",
+        "median": 902.48,
+        "category": "pokemon",
+        "listings": 2253,
+        "floor_min": 200,
+        "total_value": 5951820.81
+      },
+      {
+        "avg": 2261.33,
+        "date": "2026-10-09",
+        "median": 901.24,
+        "category": "pokemon",
+        "listings": 2244,
+        "floor_min": 200,
+        "total_value": 5923310.81
+      },
+      {
+        "avg": 2263.43,
+        "date": "2026-10-10",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2240,
+        "floor_min": 200,
+        "total_value": 5921469.81
+      },
+      {
+        "avg": 2263.43,
+        "date": "2026-10-11",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2240,
+        "floor_min": 200,
+        "total_value": 5921469.81
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-12",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-13",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-14",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-15",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-16",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-17",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-18",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-19",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-20",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-21",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-22",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-23",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-24",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-25",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-26",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-27",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2264.41,
+        "date": "2026-10-28",
+        "median": 900,
+        "category": "pokemon",
+        "listings": 2239,
+        "floor_min": 200,
+        "total_value": 5920277.95
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-29",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-30",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-10-31",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2399.83,
+        "date": "2026-11-01",
+        "median": 887.25,
+        "category": "pokemon",
+        "listings": 2434,
+        "floor_min": 200,
+        "total_value": 7256361.96
+      },
+      {
+        "avg": 2376.65,
+        "date": "2026-11-02",
+        "median": 877.59,
+        "category": "pokemon",
+        "listings": 2514,
+        "floor_min": 200,
+        "total_value": 7354218.91
+      },
+      {
+        "avg": 2384.98,
+        "date": "2026-11-03",
+        "median": 877.59,
+        "category": "pokemon",
+        "listings": 2502,
+        "floor_min": 200,
+        "total_value": 7346312.91
+      },
+      {
+        "avg": 2386.89,
+        "date": "2026-11-04",
+        "median": 877.47,
+        "category": "pokemon",
+        "listings": 2498,
+        "floor_min": 200,
+        "total_value": 7343573.41
+      },
+      {
+        "avg": 2386.61,
+        "date": "2026-11-05",
+        "median": 877.25,
+        "category": "pokemon",
+        "listings": 2494,
+        "floor_min": 200,
+        "total_value": 7339523.41
+      },
+      {
+        "avg": 2386.76,
+        "date": "2026-11-06",
+        "median": 877.25,
+        "category": "pokemon",
+        "listings": 2493,
+        "floor_min": 200,
+        "total_value": 7339068.41
+      },
+      {
+        "avg": 2388.82,
+        "date": "2026-11-07",
+        "median": 877.37,
+        "category": "pokemon",
+        "listings": 2491,
+        "floor_min": 200,
+        "total_value": 7337218.41
+      },
+      {
+        "avg": 2907.33,
+        "date": "2026-11-08",
+        "median": 865.24,
+        "category": "pokemon",
+        "listings": 2602,
+        "floor_min": 200,
+        "total_value": 8425462.24
+      },
+      {
+        "avg": 2919.11,
+        "date": "2026-11-09",
+        "median": 828.74,
+        "category": "pokemon",
+        "listings": 2629,
+        "floor_min": 200,
+        "total_value": 8586713.54
+      },
+      {
+        "avg": 2930.14,
+        "date": "2026-11-10",
+        "median": 828.02,
+        "category": "pokemon",
+        "listings": 2617,
+        "floor_min": 200,
+        "total_value": 8576885.04
+      },
+      {
+        "avg": 2936.36,
+        "date": "2026-11-11",
+        "median": 840.27,
+        "category": "pokemon",
+        "listings": 2611,
+        "floor_min": 200,
+        "total_value": 8570115.04
+      },
+      {
+        "avg": 2944.46,
+        "date": "2026-11-12",
+        "median": 840.11,
+        "category": "pokemon",
+        "listings": 2604,
+        "floor_min": 200,
+        "total_value": 8566920.55
+      },
+      {
+        "avg": 2944.53,
+        "date": "2026-11-13",
+        "median": 839.94,
+        "category": "pokemon",
+        "listings": 2602,
+        "floor_min": 200,
+        "total_value": 8561095.55
+      },
+      {
+        "avg": 2944.53,
+        "date": "2026-11-14",
+        "median": 839.94,
+        "category": "pokemon",
+        "listings": 2602,
+        "floor_min": 200,
+        "total_value": 8561095.55
+      },
+      {
+        "avg": 2946.35,
+        "date": "2026-11-15",
+        "median": 839.94,
+        "category": "pokemon",
+        "listings": 2600,
+        "floor_min": 200,
+        "total_value": 8559310.9
+      },
+      {
+        "avg": 2946.35,
+        "date": "2026-11-16",
+        "median": 839.94,
+        "category": "pokemon",
+        "listings": 2600,
+        "floor_min": 200,
+        "total_value": 8559310.9
+      },
+      {
+        "avg": 2947.02,
+        "date": "2026-11-17",
+        "median": 839.84,
+        "category": "pokemon",
+        "listings": 2599,
+        "floor_min": 200,
+        "total_value": 8557286.9
+      },
+      {
+        "avg": 2947.02,
+        "date": "2026-11-18",
+        "median": 839.84,
+        "category": "pokemon",
+        "listings": 2599,
+        "floor_min": 200,
+        "total_value": 8557286.9
+      },
+      {
+        "avg": 2947.02,
+        "date": "2026-11-19",
+        "median": 839.84,
+        "category": "pokemon",
+        "listings": 2599,
+        "floor_min": 200,
+        "total_value": 8557286.9
+      },
+      {
+        "avg": 2947.02,
+        "date": "2026-11-20",
+        "median": 839.84,
+        "category": "pokemon",
+        "listings": 2599,
+        "floor_min": 200,
+        "total_value": 8557286.9
+      },
+      {
+        "avg": 2908.86,
+        "date": "2026-11-21",
+        "median": 814.84,
+        "category": "pokemon",
+        "listings": 2727,
+        "floor_min": 200,
+        "total_value": 8932599.57
+      },
+      {
+        "avg": 2907.71,
+        "date": "2026-11-22",
+        "median": 814.84,
+        "category": "pokemon",
+        "listings": 2717,
+        "floor_min": 200,
+        "total_value": 8885561.57
+      },
+      {
+        "avg": 2924.62,
+        "date": "2026-11-23",
+        "median": 832.34,
+        "category": "pokemon",
+        "listings": 2687,
+        "floor_min": 200,
+        "total_value": 8840666.2
+      },
+      {
+        "avg": 2926.66,
+        "date": "2026-11-24",
+        "median": 827.34,
+        "category": "pokemon",
+        "listings": 2678,
+        "floor_min": 200,
+        "total_value": 8816831.2
+      },
+      {
+        "avg": 2931.07,
+        "date": "2026-11-25",
+        "median": 837.34,
+        "category": "pokemon",
+        "listings": 2672,
+        "floor_min": 200,
+        "total_value": 8812401.2
+      },
+      {
+        "avg": 2931.76,
+        "date": "2026-11-26",
+        "median": 837.34,
+        "category": "pokemon",
+        "listings": 2671,
+        "floor_min": 200,
+        "total_value": 8812183.7
+      },
+      {
+        "avg": 3209.2,
+        "date": "2026-11-27",
+        "median": 807.85,
+        "category": "pokemon",
+        "listings": 2841,
+        "floor_min": 200,
+        "total_value": 10807513.64
+      },
+      {
+        "avg": 3219.56,
+        "date": "2026-11-28",
+        "median": 810.61,
+        "category": "pokemon",
+        "listings": 2832,
+        "floor_min": 200,
+        "total_value": 10803663.64
+      },
+      {
+        "avg": 3229.69,
+        "date": "2026-11-29",
+        "median": 810.86,
+        "category": "pokemon",
+        "listings": 2816,
+        "floor_min": 200,
+        "total_value": 10782557.64
+      },
+      {
+        "avg": 3229.95,
+        "date": "2026-11-30",
+        "median": 816.74,
+        "category": "pokemon",
+        "listings": 2792,
+        "floor_min": 200,
+        "total_value": 10696306.34
+      },
+      {
+        "avg": 3241.96,
+        "date": "2026-12-01",
+        "median": 816.86,
+        "category": "pokemon",
+        "listings": 2779,
+        "floor_min": 200,
+        "total_value": 10683976.34
+      },
+      {
+        "avg": 3249.11,
+        "date": "2026-12-02",
+        "median": 816.86,
+        "category": "pokemon",
+        "listings": 2770,
+        "floor_min": 200,
+        "total_value": 10677887.34
+      },
+      {
+        "avg": 3143.24,
+        "date": "2026-12-03",
+        "median": 794.24,
+        "category": "pokemon",
+        "listings": 2912,
+        "floor_min": 200,
+        "total_value": 10894654.38
+      },
+      {
+        "avg": 3152.57,
+        "date": "2026-12-04",
+        "median": 789.99,
+        "category": "pokemon",
+        "listings": 2896,
+        "floor_min": 200,
+        "total_value": 10862727.49
+      },
+      {
+        "avg": 3156.89,
+        "date": "2026-12-05",
+        "median": 793.12,
+        "category": "pokemon",
+        "listings": 2890,
+        "floor_min": 200,
+        "total_value": 10855200.77
+      },
+      {
+        "avg": 3157.79,
+        "date": "2026-12-06",
+        "median": 791.24,
+        "category": "pokemon",
+        "listings": 2888,
+        "floor_min": 200,
+        "total_value": 10850003.69
+      },
+      {
+        "avg": 3310.96,
+        "date": "2026-12-08",
+        "median": 828.49,
+        "category": "pokemon",
+        "listings": 2655,
+        "floor_min": 200,
+        "total_value": 10449997.91
+      },
+      {
+        "avg": 3202.27,
+        "date": "2026-12-09",
+        "median": 793.82,
+        "category": "pokemon",
+        "listings": 2829,
+        "floor_min": 200,
+        "total_value": 10757960.8
+      },
+      {
+        "avg": 3216.98,
+        "date": "2026-12-10",
+        "median": 792.5,
+        "category": "pokemon",
+        "listings": 2797,
+        "floor_min": 200,
+        "total_value": 10695349.41
+      },
+      {
+        "avg": 3228.71,
+        "date": "2026-12-11",
+        "median": 797.13,
+        "category": "pokemon",
+        "listings": 2778,
+        "floor_min": 200,
+        "total_value": 10667523.02
+      },
+      {
+        "avg": 3229.27,
+        "date": "2026-12-12",
+        "median": 794.58,
+        "category": "pokemon",
+        "listings": 2776,
+        "floor_min": 200,
+        "total_value": 10660498.02
+      },
+      {
+        "avg": 3231.99,
+        "date": "2026-12-13",
+        "median": 796.6,
+        "category": "pokemon",
+        "listings": 2771,
+        "floor_min": 200,
+        "total_value": 10651382.52
+      },
+      {
+        "avg": 3245.32,
+        "date": "2026-12-14",
+        "median": 797.22,
+        "category": "pokemon",
+        "listings": 2753,
+        "floor_min": 200,
+        "total_value": 10624905.5
+      },
+      {
+        "avg": 3135,
+        "date": "2026-12-15",
+        "median": 811.12,
+        "category": "pokemon",
+        "listings": 2918,
+        "floor_min": 200,
+        "total_value": 10917552.22
+      },
+      {
+        "avg": 3143.36,
+        "date": "2026-12-16",
+        "median": 809.24,
+        "category": "pokemon",
+        "listings": 2903,
+        "floor_min": 200,
+        "total_value": 10884292.22
+      },
+      {
+        "avg": 3156.85,
+        "date": "2026-12-17",
+        "median": 810.75,
+        "category": "pokemon",
+        "listings": 2887,
+        "floor_min": 200,
+        "total_value": 10867812.13
+      },
+      {
+        "avg": 3169.14,
+        "date": "2026-12-18",
+        "median": 809.86,
+        "category": "pokemon",
+        "listings": 2873,
+        "floor_min": 200,
+        "total_value": 10851463.13
+      },
+      {
+        "avg": 3177.17,
+        "date": "2026-12-19",
+        "median": 810.37,
+        "category": "pokemon",
+        "listings": 2863,
+        "floor_min": 200,
+        "total_value": 10838168.61
+      },
+      {
+        "avg": 3179.38,
+        "date": "2026-12-20",
+        "median": 810.37,
+        "category": "pokemon",
+        "listings": 2858,
+        "floor_min": 200,
+        "total_value": 10829509.62
+      },
+      {
+        "avg": 3151.2,
+        "date": "2026-12-23",
+        "median": 814.75,
+        "category": "pokemon",
+        "listings": 2931,
+        "floor_min": 200,
+        "total_value": 10998206.28
+      },
+      {
+        "avg": 3157.72,
+        "date": "2026-12-24",
+        "median": 817.25,
+        "category": "pokemon",
+        "listings": 2923,
+        "floor_min": 200,
+        "total_value": 10991488.78
+      }
+    ]
+  },
+  "floor_pokemon": {
+    "as_of": "2026-12-24",
+    "categories": [
+      {
+        "avg": 3157.72,
+        "median": 817.25,
+        "category": "pokemon",
+        "listings": 2923,
+        "floor_min": 200,
+        "total_value": 10991488.78
       }
     ]
   }
