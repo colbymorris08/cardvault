@@ -159,15 +159,6 @@
   "index_basketball": {
     "series": [
       {
-        "avg": 2021.86,
-        "date": "2026-10-03",
-        "median": 490.33,
-        "category": "basketball",
-        "listings": 8261,
-        "floor_min": 200,
-        "total_value": 20760508.79
-      },
-      {
         "avg": 2026.17,
         "date": "2026-10-04",
         "median": 488.06,
@@ -940,33 +931,33 @@
         "listings": 13027,
         "floor_min": 200,
         "total_value": 38555250.43
+      },
+      {
+        "avg": 2232.09,
+        "date": "2027-01-02",
+        "median": 478.58,
+        "category": "basketball",
+        "listings": 13271,
+        "floor_min": 200,
+        "total_value": 38855405.79
       }
     ]
   },
   "floor_basketball": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "categories": [
       {
-        "avg": 2268.72,
-        "median": 491.74,
+        "avg": 2232.09,
+        "median": 478.58,
         "category": "basketball",
-        "listings": 13027,
+        "listings": 13271,
         "floor_min": 200,
-        "total_value": 38555250.43
+        "total_value": 38855405.79
       }
     ]
   },
   "index_football": {
     "series": [
-      {
-        "avg": 1142.69,
-        "date": "2026-10-03",
-        "median": 380.37,
-        "category": "football",
-        "listings": 7188,
-        "floor_min": 200,
-        "total_value": 12876746.2
-      },
       {
         "avg": 1106.01,
         "date": "2026-10-04",
@@ -1740,33 +1731,33 @@
         "listings": 11438,
         "floor_min": 200,
         "total_value": 37335596.93
+      },
+      {
+        "avg": 1784.53,
+        "date": "2027-01-02",
+        "median": 366.86,
+        "category": "football",
+        "listings": 11435,
+        "floor_min": 200,
+        "total_value": 37333250.93
       }
     ]
   },
   "floor_football": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "categories": [
       {
-        "avg": 1784.46,
+        "avg": 1784.53,
         "median": 366.86,
         "category": "football",
-        "listings": 11438,
+        "listings": 11435,
         "floor_min": 200,
-        "total_value": 37335596.93
+        "total_value": 37333250.93
       }
     ]
   },
   "index_baseball": {
     "series": [
-      {
-        "avg": 811.26,
-        "date": "2026-10-03",
-        "median": 354.81,
-        "category": "baseball",
-        "listings": 8721,
-        "floor_min": 200,
-        "total_value": 15507692.97
-      },
       {
         "avg": 811.85,
         "date": "2026-10-04",
@@ -2540,11 +2531,20 @@
         "listings": 13308,
         "floor_min": 200,
         "total_value": 30439043.76
+      },
+      {
+        "avg": 913.73,
+        "date": "2027-01-02",
+        "median": 348.22,
+        "category": "baseball",
+        "listings": 13308,
+        "floor_min": 200,
+        "total_value": 30439043.76
       }
     ]
   },
   "floor_baseball": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "categories": [
       {
         "avg": 913.73,
@@ -2558,15 +2558,6 @@
   },
   "index_pokemon": {
     "series": [
-      {
-        "avg": 2289.32,
-        "date": "2026-10-03",
-        "median": 909.99,
-        "category": "pokemon",
-        "listings": 2328,
-        "floor_min": 200,
-        "total_value": 6203871.61
-      },
       {
         "avg": 2292.15,
         "date": "2026-10-04",
@@ -3340,19 +3331,28 @@
         "listings": 3004,
         "floor_min": 200,
         "total_value": 11138177.29
+      },
+      {
+        "avg": 3050.01,
+        "date": "2027-01-02",
+        "median": 803.5,
+        "category": "pokemon",
+        "listings": 3084,
+        "floor_min": 200,
+        "total_value": 11213063.59
       }
     ]
   },
   "floor_pokemon": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "categories": [
       {
-        "avg": 3108.09,
-        "median": 818.12,
+        "avg": 3050.01,
+        "median": 803.5,
         "category": "pokemon",
-        "listings": 3004,
+        "listings": 3084,
         "floor_min": 200,
-        "total_value": 11138177.29
+        "total_value": 11213063.59
       }
     ]
   }
